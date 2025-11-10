@@ -1,0 +1,25 @@
+{
+  "expo": {
+    "name": "Danh Thiếp Cá Nhân",
+    "slug": "danhthiepcanhan",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "backgroundColor": "#f5f5f5",
+      "resizeMode": "contain"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#f5f5f5"
+      }
+    }
+  }
+}
+
